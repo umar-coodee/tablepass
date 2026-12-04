@@ -1,0 +1,6 @@
+{
+  "name": "TablePass",
+  "description": "Zero-server hospitality Wi-Fi QR card studio and print-ready vector PDF generator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

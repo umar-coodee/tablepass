@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@500;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script><script id="tailwind-config">tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        colors: {
+          "primary": "#325744",
+          "primary-container": "#4a705b",
+          "on-primary": "#ffffff",
+          "on-primary-container": "#c8f2d7",
+          "secondary": "#476555",
+          "secondary-container": "#c6e7d4",
+          "on-secondary-container": "#4b6959",
+          "surface": "#fbf9f4",
+          "surface-container-lowest": "#ffffff",
+          "surface-container-low": "#f5f3ee",
+          "surface-container": "#f0eee9",
+          "surface-container-high": "#eae8e3",
+          "surface-container-highest": "#e4e2dd",
+          "on-surface": "#1b1c19",
+          "on-surface-variant": "#414843",
+          "outline": "#717973",
+          "outline-variant": "#c1c8c1",
+          "background": "#fbf9f4",
+          "on-background": "#1b1c19",
+          "tertiary": "#7c401d",
+          "tertiary-container": "#995732"
+        },
+        borderRadius: {
+          "DEFAULT": "0.25rem",
+          "lg": "0.5rem",
+          "xl": "0.75rem",
+          "full": "9999px"
+        },
+        fontFamily: {
+          "label-sm": ["Plus Jakarta Sans"],
+          "label-md": ["Plus Jakarta Sans"],
+          "label-lg": ["Plus Jakarta Sans"],
+          "body-sm": ["Plus Jakarta Sans"],
+          "body-md": ["Plus Jakarta Sans"],
+          "body-lg": ["Plus Jakarta Sans"],
+          "headline-md": ["Epilogue"],
+          "headline-lg": ["Epilogue"],
+          "headline-lg-mobile": ["Epilogue"],
+          "fraunces": ["Fraunces", "serif"]
+        },
+        fontSize: {
+          "label-sm": ["11px", { lineHeight: "14px", letterSpacing: "0.04em", fontWeight: "700" }],
+          "label-md": ["12px", { lineHeight: "16px", letterSpacing: "0.02em", fontWeight: "600" }],
+          "label-lg": ["14px", { lineHeight: "20px", letterSpacing: "0.01em", fontWeight: "600" }],
+          "body-sm": ["12px", { lineHeight: "18px", fontWeight: "400" }],
+          "body-md": ["14px", { lineHeight: "22px", fontWeight: "400" }],
+          "body-lg": ["16px", { lineHeight: "26px", fontWeight: "400" }],
+          "headline-md": ["20px", { lineHeight: "28px", letterSpacing: "-0.01em", fontWeight: "600" }],
+          "headline-lg": ["28px", { lineHeight: "36px", letterSpacing: "-0.015em", fontWeight: "600" }],
+          "headline-lg-mobile": ["22px", { lineHeight: "30px", letterSpacing: "-0.01em", fontWeight: "600" }]
+        }
+      }
+    }
+};</script><style>@layer base{html,body{width:100%;margin:0;padding:0;background-color:#fbf9f4;}body{overscroll-behavior-y:none;-webkit-tap-highlight-color:transparent;color:#222B27;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style></head><body class="bg-[#fbf9f4] font-body-md text-body-md text-[#222b27] flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 bg-[#fbf9f4]/90 backdrop-blur-xl border-b border-[#e4e2dd] shadow-sm pt-safe"><div class="h-20 px-4 flex flex-col justify-center gap-1.5"><div class="flex items-center justify-between"><div class="flex items-center gap-2.5"><img alt="TablePass Logo" class="h-8 w-auto object-contain rounded-lg p-0.5 bg-white border border-[#c1c8c1]/60 shadow-xs" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBvHB8j8rn5eFjUis3QsMFp9doWZMjkTupOFNsxM8Lhzj1saejJ0D3nKIZqm5Z6BHUzx0fQppBVO_9bqZ8ug3xCjT3cTvca49CmOenr7_jeb1n3n4SV24grk_T5K3NBO4j-JDmeDkwfSUFjBdCxHoCADeRMBLVCrEcvZqm55ksmWro8eRoJsO-P6zGem-E-8k98U3PJaiv0W7SEfP8s__nxMMTVZaNmbJywwpTAy0s"/><div class="flex flex-col"><span class="font-headline-md text-headline-md tracking-tight text-[#1b1c19] leading-none">TablePass</span><span class="font-label-sm text-label-sm text-[#325744] tracking-wider uppercase mt-0.5">Serene Linen &amp; Sage Proof</span></div></div><div class="flex items-center gap-2"><button class="min-h-[44px] min-w-[44px] px-2.5 py-1.5 rounded-full bg-white border border-[#c1c8c1] flex items-center gap-1.5 transition-colors hover:bg-[#f5f3ee] active:scale-95 shadow-xs" type="button"><span class="material-symbols-outlined text-[16px] text-[#4a705b]">memory</span><span class="font-label-sm text-label-sm text-[#414843] uppercase">RAM Wipe</span><span class="inline-block px-1.5 py-0.5 rounded-full bg-[#f0eee9] text-[#325744] font-label-sm text-label-sm border border-[#c1c8c1]/70 font-semibold">OFF</span></button><div class="w-8 h-8 rounded-full bg-[#4a705b] text-white flex items-center justify-center shrink-0 shadow-xs"><span class="material-symbols-outlined text-white text-[18px]">person</span></div></div></div><div class="flex items-center justify-between"><div class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-[#c2ecd2]/60 text-[#1b3d2b] border border-[#a7d0b7]"><span class="w-1.5 h-1.5 rounded-full bg-[#325744] animate-pulse"></span><span class="font-label-sm text-label-sm tracking-wide font-medium">Zero-Server | Client-Side Crypt</span></div><span class="font-label-sm text-label-sm text-[#717973] truncate max-w-[170px]">Brand • Serene Linen</span></div></div></header><main class="flex flex-col relative w-full px-4 pt-20 pb-24 bg-[#fbf9f4] min-h-screen"><div class="flex flex-col w-full pb-8 space-y-4">
+<!-- Interactive Segmented Preview & Mode Indicator -->
+<div class="bg-white border border-[#e4e2dd] rounded-2xl p-3.5 shadow-sm flex items-center justify-between">
+<div class="flex items-center gap-2.5">
+<div class="w-8 h-8 rounded-xl bg-[#c2ecd2] text-[#294e3b] flex items-center justify-center shadow-xs">
+<span class="material-symbols-outlined text-[18px]">palette</span>
+</div>
+<div>
+<p class="font-headline-md text-headline-md text-[#1b1c19] leading-tight">Brand &amp; Typography</p>
+<p class="font-label-sm text-label-sm text-[#476555] tracking-wide">Serene Sage &amp; Oat Linen Stock</p>
+</div>
+</div>
+<div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-[#f5f3ee] border border-[#c1c8c1]">
+<span class="material-symbols-outlined text-[14px] text-[#325744]">verified</span>
+<span class="font-label-sm text-label-sm text-[#325744] uppercase font-semibold">Proof-Ready</span>
+</div>
+</div>
+<!-- Real-time Specimen Micro-Card Proof Banner (Serene Linen & Sage Specimen) -->
+<div class="relative bg-gradient-to-br from-[#f5f3ee] to-[#ece8e0] border border-[#c1c8c1] rounded-2xl p-4 shadow-sm overflow-hidden">
+<div class="absolute -right-8 -top-8 w-28 h-28 bg-[#a7d0b7]/25 rounded-full blur-2xl pointer-events-none"></div>
+<div class="flex items-start justify-between gap-3 relative z-10">
+<div class="flex-1">
+<div class="flex items-center gap-2 mb-1">
+<span class="font-label-sm text-label-sm text-[#4a705b] uppercase tracking-wider font-semibold">Live Specimen Spec</span>
+<span class="px-2 py-0.5 rounded-full bg-white/90 text-[#325744] font-label-sm text-label-sm border border-[#c1c8c1]">ISO/IEC 18004</span>
+</div>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-[#1b1c19] tracking-tight font-fraunces" id="specimenVenuePreview">Bluebird Roasters</h2>
+<p class="font-body-md text-body-md text-[#476555] italic mt-0.5" id="specimenHeadlinePreview">Free Guest Wi-Fi</p>
+<p class="font-label-sm text-label-sm text-[#717973] mt-1" id="specimenDualLangPreview">Escanea para conectar a la red</p>
+</div>
+<!-- Mini Live QR Specimen with Center Badge in Serene Linen & Sage styling -->
+<div class="relative w-20 h-20 bg-white border border-[#c1c8c1] rounded-xl p-1.5 shadow-sm flex items-center justify-center shrink-0">
+<svg class="w-full h-full text-[#325744]" fill="currentColor" viewbox="0 0 100 100">
+<!-- Top Left Finder -->
+<rect fill="none" height="28" rx="3" stroke="currentColor" stroke-width="4.5" width="28" x="5" y="5"></rect>
+<rect fill="currentColor" height="14" rx="2" width="14" x="12" y="12"></rect>
+<!-- Top Right Finder -->
+<rect fill="none" height="28" rx="3" stroke="currentColor" stroke-width="4.5" width="28" x="67" y="5"></rect>
+<rect fill="currentColor" height="14" rx="2" width="14" x="74" y="12"></rect>
+<!-- Bottom Left Finder -->
+<rect fill="none" height="28" rx="3" stroke="currentColor" stroke-width="4.5" width="28" x="5" y="67"></rect>
+<rect fill="currentColor" height="14" rx="2" width="14" x="12" y="74"></rect>
+<!-- Decorative Modules -->
+<rect height="6" rx="1.5" width="6" x="38" y="8"></rect>
+<rect height="6" rx="1.5" width="6" x="48" y="14"></rect>
+<rect height="6" rx="1.5" width="6" x="56" y="8"></rect>
+<rect height="6" rx="1.5" width="6" x="8" y="42"></rect>
+<rect height="6" rx="1.5" width="6" x="18" y="48"></rect>
+<rect height="6" rx="1.5" width="6" x="86" y="42"></rect>
+<rect height="6" rx="1.5" width="6" x="76" y="50"></rect>
+<rect height="6" rx="1.5" width="6" x="42" y="78"></rect>
+<rect height="6" rx="1.5" width="6" x="52" y="86"></rect>
+<rect height="6" rx="1.5" width="6" x="64" y="74"></rect>
+<rect height="6" rx="1.5" width="6" x="80" y="80"></rect>
+</svg>
+<!-- Center Emblem -->
+<div class="absolute inset-0 m-auto w-7 h-7 rounded-lg bg-[#fbf9f4] border border-[#a7d0b7] shadow-xs flex items-center justify-center p-0.5">
+<img alt="TablePass Logo" class="w-full h-full object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBvHB8j8rn5eFjUis3QsMFp9doWZMjkTupOFNsxM8Lhzj1saejJ0D3nKIZqm5Z6BHUzx0fQppBVO_9bqZ8ug3xCjT3cTvca49CmOenr7_jeb1n3n4SV24grk_T5K3NBO4j-JDmeDkwfSUFjBdCxHoCADeRMBLVCrEcvZqm55ksmWro8eRoJsO-P6zGem-E-8k98U3PJaiv0W7SEfP8s__nxMMTVZaNmbJywwpTAy0s"/>
+</div>
+</div>
+</div>
+<!-- Footer Strip Preview -->
+<div class="mt-3 pt-2 bg-white/80 border border-[#e4e2dd] rounded-xl px-3 py-2 flex items-center justify-between">
+<p class="font-label-sm text-label-sm text-[#414843] truncate max-w-[210px]" id="specimenFooterPreview">
+        Instagram: @bluebirdroasters • 2h laptop limit during lunch rush
+      </p>
+<span class="font-label-sm text-label-sm text-[#325744] uppercase font-semibold">Card Back</span>
+</div>
+</div>
+<!-- SECTION 1: Venue Brand Identity -->
+<div class="bg-white border border-[#e4e2dd] rounded-2xl p-4 shadow-sm space-y-3.5">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-[#325744]">storefront</span>
+<h3 class="font-headline-md text-headline-md text-[#1b1c19]">1. Venue Brand Identity</h3>
+</div>
+<span class="font-label-sm text-label-sm text-[#4a705b] uppercase font-semibold">Essential Mark</span>
+</div>
+<!-- Venue Name Field -->
+<div class="space-y-1.5">
+<label class="font-label-md text-label-md text-[#414843]" for="venueNameInput">Venue Master Name</label>
+<div class="relative">
+<input class="w-full px-3.5 py-2.5 bg-[#fbf9f4] text-[#1b1c19] border border-[#c1c8c1] rounded-xl font-headline-md text-headline-md focus:outline-none focus:border-[#325744] focus:bg-white shadow-xs transition-colors" id="venueNameInput" placeholder="e.g. Bluebird Roasters" type="text" value="Bluebird Roasters"/>
+<span class="absolute right-3.5 top-3.5 material-symbols-outlined text-[18px] text-[#717973]">edit</span>
+</div>
+</div>
+<!-- Logo Upload Widget -->
+<div class="bg-[#f5f3ee] border border-[#e4e2dd] rounded-xl p-3.5 space-y-3">
+<div class="flex items-center gap-3">
+<div class="relative w-14 h-14 rounded-xl bg-white border border-[#c1c8c1] p-2 shadow-xs flex items-center justify-center shrink-0">
+<img alt="TablePass Logo" class="w-full h-full object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBvHB8j8rn5eFjUis3QsMFp9doWZMjkTupOFNsxM8Lhzj1saejJ0D3nKIZqm5Z6BHUzx0fQppBVO_9bqZ8ug3xCjT3cTvca49CmOenr7_jeb1n3n4SV24grk_T5K3NBO4j-JDmeDkwfSUFjBdCxHoCADeRMBLVCrEcvZqm55ksmWro8eRoJsO-P6zGem-E-8k98U3PJaiv0W7SEfP8s__nxMMTVZaNmbJywwpTAy0s"/>
+<span class="absolute -top-1 -right-1 w-4 h-4 bg-[#325744] text-white rounded-full flex items-center justify-center text-[10px] font-bold">✓</span>
+</div>
+<div class="flex-1 min-w-0">
+<p class="font-label-md text-label-md text-[#1b1c19] truncate font-medium">bluebird_mark_vector.svg</p>
+<p class="font-body-sm text-body-sm text-[#717973]">Max 1024px • Scaled to 300 DPI Letterpress</p>
+<button class="mt-1 text-[#325744] font-label-sm text-label-sm inline-flex items-center gap-1 active:opacity-75 hover:text-[#294e3b] font-medium" type="button">
+<span class="material-symbols-outlined text-[14px]">cloud_upload</span>
+            Replace Logo (PNG/SVG/WebP)
+          </button>
+</div>
+</div>
+<!-- Center Logo Toggle -->
+<div class="flex items-center justify-between pt-2.5 border-t border-[#e4e2dd]">
+<div class="space-y-0.5 pr-2">
+<label class="font-body-md text-body-md text-[#1b1c19] font-medium block" for="badgeToggle">Embed Center Logo Badge in QR Code</label>
+<p class="font-body-sm text-body-sm text-[#717973]">Injects insulated emblem with auto-padding</p>
+</div>
+<button aria-checked="true" class="w-12 h-6 bg-[#325744] rounded-full p-0.5 transition-colors focus:outline-none flex items-center justify-end shadow-xs" id="badgeToggle" role="switch">
+<span class="w-5 h-5 bg-white rounded-full shadow-sm"></span>
+</button>
+</div>
+<!-- QR Error Correction Indicator Card -->
+<div class="bg-white border border-[#c1c8c1] rounded-xl p-3 flex items-start gap-2.5 shadow-xs">
+<span class="material-symbols-outlined text-[16px] text-[#325744] shrink-0 mt-0.5">security</span>
+<div class="space-y-0.5">
+<p class="font-label-sm text-label-sm text-[#325744] uppercase font-semibold">Adaptive ECC: Level H (30% Recovery)</p>
+<p class="font-body-sm text-body-sm text-[#414843]">Engine automatically expanded Reed-Solomon polynomial to ensure camera lock over center badge.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- SECTION 2: Color & Scannability Guardrail -->
+<div class="bg-white border border-[#e4e2dd] rounded-2xl p-4 shadow-sm space-y-3.5">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-[#325744]">contrast</span>
+<h3 class="font-headline-md text-headline-md text-[#1b1c19]">2. Scannability Guardrail</h3>
+</div>
+<span class="px-2.5 py-0.5 rounded-full bg-[#c2ecd2]/60 text-[#294e3b] border border-[#a7d0b7] font-label-sm text-label-sm font-semibold">14.2:1 WCAG AAA</span>
+</div>
+<!-- Color Pickers Row (Serene Linen & Sage Swatches) -->
+<div class="grid grid-cols-2 gap-2.5">
+<!-- Primary Typography Color -->
+<div class="bg-[#f5f3ee] border border-[#e4e2dd] rounded-xl p-3 space-y-2 shadow-xs">
+<span class="font-label-sm text-label-sm text-[#717973] uppercase">Primary Typography</span>
+<div class="flex items-center gap-2.5">
+<div class="w-7 h-7 rounded-lg bg-[#222B27] border border-[#c1c8c1] shadow-xs shrink-0"></div>
+<div class="min-w-0">
+<p class="font-label-md text-label-md text-[#1b1c19] font-semibold">#222B27</p>
+<p class="font-body-sm text-body-sm text-[#717973] truncate">Gentle Slate</p>
+</div>
+</div>
+</div>
+<!-- Accent / QR Color -->
+<div class="bg-[#f5f3ee] border border-[#e4e2dd] rounded-xl p-3 space-y-2 shadow-xs">
+<span class="font-label-sm text-label-sm text-[#717973] uppercase">QR &amp; Accent Tint</span>
+<div class="flex items-center gap-2.5">
+<div class="w-7 h-7 rounded-lg bg-[#325744] border border-[#a7d0b7] shadow-xs shrink-0"></div>
+<div class="min-w-0">
+<p class="font-label-md text-label-md text-[#1b1c19] font-semibold">#325744</p>
+<p class="font-body-sm text-body-sm text-[#717973] truncate">Sage Forest</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Live WCAG & ISO Contrast Status -->
+<div class="bg-[#fbf9f4] border border-[#c1c8c1] rounded-xl p-3.5 space-y-2.5 shadow-xs">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-[#717973] uppercase">Photometric Audit</span>
+<span class="font-label-sm text-label-sm text-[#325744] font-bold">14.2:1 WCAG AAA</span>
+</div>
+<!-- Contrast Meter Bar (Calm teal/sage gradient) -->
+<div class="w-full bg-[#e4e2dd] rounded-full h-2.5 overflow-hidden flex">
+<div class="bg-gradient-to-r from-[#a7d0b7] via-[#4a705b] to-[#325744] h-full w-[88%] rounded-full shadow-xs"></div>
+<div class="bg-[#e4e2dd] h-full w-[12%]"></div>
+</div>
+<div class="flex items-center justify-between pt-1">
+<p class="font-body-sm text-body-sm text-[#1b1c19] font-medium">ISO/IEC Scannability Guaranteed</p>
+<span class="px-2 py-0.5 rounded-full bg-white border border-[#c1c8c1] text-[#325744] font-label-sm text-label-sm">
+          Quiet Zone: 4-Module Invariant
+        </span>
+</div>
+<!-- Auto Guardrail Toggle -->
+<div class="pt-2 border-t border-[#e4e2dd] flex items-center justify-between">
+<div class="pr-2">
+<p class="font-body-sm text-body-sm text-[#1b1c19] font-medium">Auto-adjust QR if contrast drops &lt; 4.5:1</p>
+<p class="font-label-sm text-label-sm text-[#717973]">Preserves instant iOS &amp; Android barcode acquisition</p>
+</div>
+<button aria-checked="true" class="w-10 h-5 bg-[#325744] rounded-full p-0.5 transition-colors focus:outline-none flex items-center justify-end shadow-xs" role="switch">
+<span class="w-4 h-4 bg-white rounded-full shadow-sm"></span>
+</button>
+</div>
+</div>
+</div>
+<!-- SECTION 3: Curated Hospitality Typography & Language -->
+<div class="bg-white border border-[#e4e2dd] rounded-2xl p-4 shadow-sm space-y-3.5">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-[#325744]">match_case</span>
+<h3 class="font-headline-md text-headline-md text-[#1b1c19]">3. Typography &amp; Language</h3>
+</div>
+<span class="font-label-sm text-label-sm text-[#4a705b] uppercase font-semibold">Typeshop</span>
+</div>
+<!-- Font Family Selection -->
+<div class="space-y-2">
+<label class="font-label-md text-label-md text-[#414843]">Editorial Headline Typeface</label>
+<div class="grid grid-cols-1 gap-2">
+<!-- Option 1: Fraunces (Selected) -->
+<div class="p-3 rounded-xl bg-[#f5f3ee] border border-[#4a705b] shadow-xs flex items-center justify-between cursor-pointer">
+<div class="flex items-center gap-3">
+<span class="w-4 h-4 rounded-full bg-[#325744] flex items-center justify-center text-white text-[10px] font-bold">●</span>
+<div>
+<p class="font-headline-md text-headline-md text-[#1b1c19] font-fraunces">Fraunces</p>
+<p class="font-body-sm text-body-sm text-[#717973]">Warm Editorial Serif • Mid-century artisan posture</p>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-[#325744] uppercase font-bold tracking-wider px-2 py-0.5 rounded-full bg-white border border-[#c1c8c1]">Active</span>
+</div>
+<!-- Option 2: Plus Jakarta Sans -->
+<div class="p-3 rounded-xl bg-white border border-[#e4e2dd] hover:bg-[#f5f3ee] transition-colors flex items-center justify-between cursor-pointer">
+<div class="flex items-center gap-3">
+<span class="w-4 h-4 rounded-full border border-[#c1c8c1] bg-[#fbf9f4]"></span>
+<div>
+<p class="font-body-lg text-body-lg text-[#1b1c19] font-semibold">Plus Jakarta Sans</p>
+<p class="font-body-sm text-body-sm text-[#717973]">Modern Geometric • Crisp contemporary legibility</p>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-[#717973]">Select</span>
+</div>
+<!-- Option 3: Courier Craft -->
+<div class="p-3 rounded-xl bg-white border border-[#e4e2dd] hover:bg-[#f5f3ee] transition-colors flex items-center justify-between cursor-pointer">
+<div class="flex items-center gap-3">
+<span class="w-4 h-4 rounded-full border border-[#c1c8c1] bg-[#fbf9f4]"></span>
+<div>
+<p class="font-label-lg text-label-lg text-[#1b1c19] font-semibold tracking-wider font-mono">Courier Craft</p>
+<p class="font-body-sm text-body-sm text-[#717973]">Rustic Monospace • Authentic mechanical print shop</p>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-[#717973]">Select</span>
+</div>
+</div>
+</div>
+<!-- Headline Copy Input -->
+<div class="space-y-1.5">
+<label class="font-label-md text-label-md text-[#414843]" for="headlineCopyInput">Headline Display Copy</label>
+<input class="w-full px-3.5 py-2 bg-[#fbf9f4] text-[#1b1c19] border border-[#c1c8c1] rounded-xl font-headline-md text-headline-md focus:outline-none focus:border-[#325744] focus:bg-white shadow-xs" id="headlineCopyInput" type="text" value="Free Guest Wi-Fi"/>
+</div>
+<!-- Dual Language Toggle & Settings -->
+<div class="bg-[#f5f3ee] border border-[#e4e2dd] rounded-xl p-3.5 space-y-3">
+<div class="flex items-center justify-between">
+<div>
+<p class="font-body-md text-body-md text-[#1b1c19] font-medium">Dual-Language Specimen</p>
+<p class="font-body-sm text-body-sm text-[#717973]">Primary English + Secondary localized instruction</p>
+</div>
+<button aria-checked="true" class="w-10 h-5 bg-[#325744] rounded-full p-0.5 transition-colors focus:outline-none flex items-center justify-end shadow-xs" role="switch">
+<span class="w-4 h-4 bg-white rounded-full shadow-sm"></span>
+</button>
+</div>
+<!-- Secondary Language Selection Card -->
+<div class="bg-white border border-[#c1c8c1] rounded-xl p-2.5 flex items-center justify-between shadow-xs">
+<div class="flex items-center gap-2.5">
+<span class="material-symbols-outlined text-[18px] text-[#325744]">translate</span>
+<div>
+<p class="font-label-md text-label-md text-[#1b1c19] font-semibold">Spanish — Español</p>
+<p class="font-body-sm text-body-sm text-[#717973] italic">"Escanea para conectar"</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-[18px] text-[#717973]">expand_more</span>
+</div>
+<!-- Additional Multi-Language Chips (Calming pill chips) -->
+<div class="space-y-1.5 pt-1">
+<span class="font-label-sm text-label-sm text-[#717973] uppercase font-semibold">Quick Switch Locales:</span>
+<div class="flex flex-wrap gap-1.5">
+<button class="px-3 py-1 rounded-full bg-white text-[#222b27] border border-[#c1c8c1] font-label-sm text-label-sm shadow-xs hover:bg-[#e4e2dd] hover:border-[#325744]/40 active:scale-95 transition-colors" type="button">
+            French (Français)
+          </button>
+<button class="px-3 py-1 rounded-full bg-white text-[#222b27] border border-[#c1c8c1] font-label-sm text-label-sm shadow-xs hover:bg-[#e4e2dd] hover:border-[#325744]/40 active:scale-95 transition-colors" type="button">
+            German (Deutsch)
+          </button>
+<button class="px-3 py-1 rounded-full bg-white text-[#222b27] border border-[#c1c8c1] font-label-sm text-label-sm shadow-xs hover:bg-[#e4e2dd] hover:border-[#325744]/40 active:scale-95 transition-colors" type="button">
+            Japanese (日本語)
+          </button>
+<button class="px-3 py-1 rounded-full bg-white text-[#222b27] border border-[#c1c8c1] font-label-sm text-label-sm shadow-xs hover:bg-[#e4e2dd] hover:border-[#325744]/40 active:scale-95 transition-colors" type="button">
+            Arabic (العربية RTL)
+          </button>
+</div>
+</div>
+</div>
+</div>
+<!-- SECTION 4: Footer & Hospitality Policy Note -->
+<div class="bg-white border border-[#e4e2dd] rounded-2xl p-4 shadow-sm space-y-3.5">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-[#325744]">hotel_class</span>
+<h3 class="font-headline-md text-headline-md text-[#1b1c19]">4. Hospitality Policy</h3>
+</div>
+<span class="font-label-sm text-label-sm text-[#717973]">Card Footer</span>
+</div>
+<div class="space-y-1.5">
+<label class="font-label-md text-label-md text-[#414843]" for="footerCopyInput">Footnote, Socials &amp; Courtesy Rules</label>
+<textarea class="w-full px-3.5 py-2 bg-[#fbf9f4] text-[#1b1c19] border border-[#c1c8c1] rounded-xl font-body-md text-body-md focus:outline-none focus:border-[#325744] focus:bg-white shadow-xs resize-none" id="footerCopyInput" rows="2">Instagram: @bluebirdroasters • 2h laptop limit during lunch rush</textarea>
+<div class="flex justify-between items-center text-[#717973] font-label-sm text-label-sm pt-0.5">
+<span>Subtle 8pt micro-print on bottom cut-line</span>
+<span>61/90 Chars</span>
+</div>
+</div>
+</div>
+<!-- Primary Action Dock -->
+<div class="pt-2 flex flex-col gap-2.5">
+<button class="w-full py-3.5 px-4 rounded-full bg-[#325744] text-white font-headline-md text-headline-md shadow-[0_4px_14px_rgba(50,87,68,0.25)] flex items-center justify-center gap-2 transition-transform active:scale-[0.99] hover:bg-[#294e3b]" id="previewCardBtn" type="button">
+<span class="material-symbols-outlined text-[20px]">layers</span>
+<span>Preview on Card (1:1 Studio Proof)</span>
+</button>
+<div class="flex items-center justify-center gap-2 text-center text-[#717973]">
+<span class="material-symbols-outlined text-[14px] text-[#325744]">lock_clock</span>
+<span class="font-label-sm text-label-sm">Cryptographic payload baked locally in device RAM</span>
+</div>
+</div>
+</div>
+<script>
+  // Dynamic Synchronizer for Micro Specimen Preview
+  const venueInput = document.getElementById('venueNameInput');
+  const headlineInput = document.getElementById('headlineCopyInput');
+  const footerInput = document.getElementById('footerCopyInput');
+
+  const venuePreview = document.getElementById('specimenVenuePreview');
+  const headlinePreview = document.getElementById('specimenHeadlinePreview');
+  const footerPreview = document.getElementById('specimenFooterPreview');
+  const previewBtn = document.getElementById('previewCardBtn');
+
+  if (venueInput && venuePreview) {
+    venueInput.addEventListener('input', (e) => {
+      venuePreview.textContent = e.target.value || 'Venue Specimen';
+    });
+  }
+
+  if (headlineInput && headlinePreview) {
+    headlineInput.addEventListener('input', (e) => {
+      headlinePreview.textContent = e.target.value || 'Free Guest Wi-Fi';
+    });
+  }
+
+  if (footerInput && footerPreview) {
+    footerInput.addEventListener('input', (e) => {
+      footerPreview.textContent = e.target.value || 'Card footnote rules';
+    });
+  }
+
+  if (previewBtn) {
+    previewBtn.addEventListener('click', () => {
+      previewBtn.classList.add('opacity-90');
+      setTimeout(() => previewBtn.classList.remove('opacity-90'), 180);
+    });
+  }
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-[#fbf9f4]/90 backdrop-blur-xl border-t border-[#e4e2dd] shadow-sm" data-active-classes="text-[#294e3b] font-medium bg-[#c2ecd2]/50"><div class="flex justify-around items-center h-16 px-1"><a class="flex flex-col items-center justify-center min-w-[44px] min-h-[44px] w-full py-1 text-[#717973] hover:text-[#1b1c19] transition-colors rounded-lg" data-path="wi-fi" href="#"><span class="material-symbols-outlined text-[20px]">wifi</span><span class="font-label-sm text-label-sm mt-0.5">1. Wi-Fi</span></a><a class="flex flex-col items-center justify-center min-w-[44px] min-h-[44px] w-full py-1 text-[#717973] hover:text-[#1b1c19] transition-colors rounded-lg" data-path="studio" href="#"><span class="material-symbols-outlined text-[20px]">aspect_ratio</span><span class="font-label-sm text-label-sm mt-0.5">2. Studio</span></a><a aria-current="page" class="flex flex-col items-center justify-center min-w-[44px] min-h-[44px] w-full py-1 transition-colors rounded-xl text-[#294e3b] font-medium bg-[#c2ecd2]/50 border border-[#a7d0b7] shadow-xs" data-path="brand" href="#"><span class="material-symbols-outlined text-[20px]">palette</span><span class="font-label-sm text-label-sm mt-0.5">3. Brand</span></a><a class="flex flex-col items-center justify-center min-w-[44px] min-h-[44px] w-full py-1 text-[#717973] hover:text-[#1b1c19] transition-colors rounded-lg" data-path="export" href="#"><span class="material-symbols-outlined text-[20px]">print</span><span class="font-label-sm text-label-sm mt-0.5">4. Export</span></a></div></nav></body></html>

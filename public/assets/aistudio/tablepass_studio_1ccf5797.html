@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/>
+<meta content="mobile_tab" name="shell-type"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@500;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary-fixed": "#c2ecd2",
+            "on-secondary-fixed": "#022014",
+            "on-error": "#ffffff",
+            "inverse-primary": "#a7d0b7",
+            "outline": "#717973",
+            "background": "#fbf9f4",
+            "tertiary-container": "#995732",
+            "primary-container": "#4a705b",
+            "on-error-container": "#93000a",
+            "tertiary-fixed-dim": "#ffb691",
+            "error-container": "#ffdad6",
+            "on-primary-container": "#c8f2d7",
+            "on-primary-fixed": "#002113",
+            "surface-container": "#f0eee9",
+            "surface": "#fbf9f4",
+            "surface-variant": "#e4e2dd",
+            "on-secondary-container": "#4b6959",
+            "primary-fixed-dim": "#a7d0b7",
+            "on-tertiary-container": "#ffe2d5",
+            "on-primary-fixed-variant": "#294e3b",
+            "inverse-on-surface": "#f2f1ec",
+            "surface-container-high": "#eae8e3",
+            "inverse-surface": "#30312e",
+            "secondary-fixed-dim": "#adcebb",
+            "error": "#ba1a1a",
+            "surface-dim": "#dbdad5",
+            "surface-container-highest": "#e4e2dd",
+            "on-tertiary-fixed-variant": "#713714",
+            "on-surface": "#1b1c19",
+            "outline-variant": "#c1c8c1",
+            "on-secondary": "#ffffff",
+            "surface-bright": "#fbf9f4",
+            "on-tertiary-fixed": "#341100",
+            "on-secondary-fixed-variant": "#2f4d3e",
+            "tertiary": "#7c401d",
+            "surface-tint": "#406652",
+            "surface-container-low": "#f5f3ee",
+            "primary": "#325744",
+            "tertiary-fixed": "#ffdbcb",
+            "on-primary": "#ffffff",
+            "on-tertiary": "#ffffff",
+            "secondary-fixed": "#c9ead6",
+            "surface-container-lowest": "#ffffff",
+            "on-surface-variant": "#414843",
+            "on-background": "#1b1c19",
+            "secondary": "#476555",
+            "secondary-container": "#c6e7d4",
+            "sage": {
+              50: "#f3f7f4",
+              100: "#e3ece6",
+              200: "#c7dbcf",
+              500: "#4a705b",
+              600: "#3e6551",
+              700: "#325744",
+              800: "#294637"
+            }
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "2xl": "1rem",
+            "3xl": "1.5rem",
+            "full": "9999px"
+          },
+          fontFamily: {
+            "display": ["Epilogue", "sans-serif"],
+            "headline": ["Epilogue", "sans-serif"],
+            "body": ["Plus Jakarta Sans", "sans-serif"],
+            "label": ["Plus Jakarta Sans", "sans-serif"]
+          }
+        }
+      }
+    };
+  </script>
+<style>
+    @layer base {
+      html, body {
+        width: 100%;
+        margin: 0;
+        padding: 0;
+        background-color: #fbf9f4;
+        color: #222b27;
+      }
+      body {
+        overscroll-behavior-y: none;
+        -webkit-tap-highlight-color: transparent;
+      }
+      .pb-safe { padding-bottom: env(safe-area-inset-bottom, 0px); }
+      .pt-safe { padding-top: env(safe-area-inset-top, 0px); }
+      main > :first-child { margin-top: 0 !important; }
+      main > :last-child { margin-bottom: 0 !important; }
+    }
+    ::-webkit-scrollbar { display: none; }
+  </style>
+</head>
+<body class="bg-[#fbf9f4] font-body text-[#222b27] flex flex-col min-h-screen antialiased selection:bg-sage-100 selection:text-sage-800">
+<!-- Serene Top Bar -->
+<header class="fixed top-0 w-full z-50 bg-[#fbf9f4]/90 backdrop-blur-md border-b border-[#e5e2dc] pt-safe transition-all shadow-[0_1px_8px_rgba(0,0,0,0.03)]">
+<div class="h-20 px-4 flex flex-col justify-center gap-1.5">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2.5">
+<img alt="TablePass Logo" class="h-9 w-auto object-contain rounded-xl p-1 bg-white border border-[#e5e2dc] shadow-sm" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBvHB8j8rn5eFjUis3QsMFp9doWZMjkTupOFNsxM8Lhzj1saejJ0D3nKIZqm5Z6BHUzx0fQppBVO_9bqZ8ug3xCjT3cTvca49CmOenr7_jeb1n3n4SV24grk_T5K3NBO4j-JDmeDkwfSUFjBdCxHoCADeRMBLVCrEcvZqm55ksmWro8eRoJsO-P6zGem-E-8k98U3PJaiv0W7SEfP8s__nxMMTVZaNmbJywwpTAy0s"/>
+<div class="flex flex-col">
+<span class="font-headline font-semibold text-[19px] tracking-tight text-[#222b27] leading-none">TablePass</span>
+<span class="font-label text-[11px] text-[#4a705b] tracking-wider uppercase mt-1 font-semibold">Artisanal Studio Proof</span>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<button class="min-h-[40px] px-2.5 py-1 rounded-xl bg-white border border-[#e5e2dc] flex items-center gap-1.5 shadow-sm text-[#4a5550] hover:bg-[#f5f3ee] transition-colors active:scale-95" type="button">
+<span class="material-symbols-outlined text-[16px] text-[#4a705b]">memory</span>
+<span class="font-label text-[11px] uppercase font-semibold">RAM Wipe</span>
+<span class="inline-block px-1.5 py-0.5 rounded-md bg-[#f5f3ee] text-[#4a5550] text-[10px] font-bold border border-[#e5e2dc]">OFF</span>
+</button>
+<div class="w-9 h-9 rounded-full bg-[#e3ece6] text-[#325744] flex items-center justify-center shrink-0 border border-[#c7dbcf] shadow-sm">
+<span class="material-symbols-outlined text-[19px]">person</span>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between text-[11px]">
+<div class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-[#e3ece6] border border-[#c7dbcf] text-[#294637]">
+<span class="w-1.5 h-1.5 rounded-full bg-[#4a705b] animate-pulse"></span>
+<span class="font-label tracking-wide font-medium">Zero-Server • Client-Side Crypt</span>
+</div>
+<span class="font-label text-[#717973] truncate max-w-[170px] font-medium">Studio • Linen &amp; Sage</span>
+</div>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex flex-col relative w-full px-4 pt-24 pb-28 bg-[#fbf9f4] min-h-screen">
+<div class="flex flex-col w-full gap-4 pb-4">
+<!-- Viewport Switcher & Serene Stage Header -->
+<div class="flex flex-col gap-3 bg-white border border-[#e5e2dc] p-4 rounded-2xl shadow-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2.5">
+<span class="inline-flex items-center justify-center w-8 h-8 rounded-xl bg-sage-50 text-[#325744] border border-[#c7dbcf] shadow-xs">
+<span class="material-symbols-outlined text-[18px]">draw</span>
+</span>
+<div>
+<h2 class="font-headline font-semibold text-[18px] text-[#222b27] leading-tight">Live Studio Proof</h2>
+<p class="font-label text-[11px] text-[#4a705b] tracking-wider uppercase font-semibold">Stage: Physical Specimen 1:1</p>
+</div>
+</div>
+<div class="flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-sage-50 border border-[#c7dbcf] text-[#325744]">
+<span class="w-2 h-2 rounded-full bg-[#4a705b] animate-pulse"></span>
+<span class="font-label text-[11px] font-semibold">Auto-Sync On</span>
+</div>
+</div>
+<!-- Mode Selector Segmented -->
+<div class="grid grid-cols-2 gap-1.5 bg-[#f5f3ee] p-1 rounded-xl border border-[#e5e2dc]">
+<button class="flex items-center justify-center gap-1.5 py-2 px-3 rounded-lg bg-white text-[#222b27] shadow-sm font-label text-[13px] font-semibold border border-[#e5e2dc] transition-all" id="tab-proof" onclick="switchStudioView('proof')" type="button">
+<span class="material-symbols-outlined text-[16px] text-[#4a705b]">visibility</span>
+<span>Print Proof Canvas</span>
+</button>
+<button class="flex items-center justify-center gap-1.5 py-2 px-3 rounded-lg text-[#616b65] hover:text-[#222b27] font-label text-[13px] font-medium transition-all" id="tab-controls" onclick="switchStudioView('controls')" type="button">
+<span class="material-symbols-outlined text-[16px]">tune</span>
+<span>Layout &amp; Typo</span>
+</button>
+</div>
+</div>
+<!-- 1. LIVE WYSIWYG PRINT PREVIEW CANVAS -->
+<div class="flex flex-col gap-3" id="view-proof-container">
+<!-- Canvas Ambient Board (Soft Oat Linen Stage) -->
+<div class="relative w-full bg-[#f5f3ee] border border-[#e5e2dc] p-5 sm:p-7 rounded-2xl flex flex-col items-center shadow-inner overflow-hidden">
+<!-- Registration Corner Marks in Gentle Sage Outline -->
+<div class="absolute top-2.5 left-2.5 flex items-center gap-1 text-[#4a705b]/60">
+<span class="material-symbols-outlined text-[13px]">crop</span>
+<span class="font-label text-[9px] font-semibold tracking-wider">REG-TL</span>
+</div>
+<div class="absolute top-2.5 right-2.5 flex items-center gap-1 text-[#4a705b]/60">
+<span class="font-label text-[9px] font-semibold tracking-wider">300 DPI</span>
+<span class="material-symbols-outlined text-[13px]">crop</span>
+</div>
+<div class="absolute bottom-2.5 left-2.5 flex items-center gap-1 text-[#4a705b]/60">
+<span class="material-symbols-outlined text-[13px]">crop</span>
+<span class="font-label text-[9px] font-semibold tracking-wider">BLEED 3mm</span>
+</div>
+<div class="absolute bottom-2.5 right-2.5 flex items-center gap-1 text-[#4a705b]/60">
+<span class="font-label text-[9px] font-semibold tracking-wider">COTTON LINEN</span>
+<span class="material-symbols-outlined text-[13px]">crop</span>
+</div>
+<!-- Verified Payload Floating Badge (Eucalyptus Green Tag) -->
+<div class="mb-4 z-10 flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/95 backdrop-blur border border-[#c7dbcf] text-[#294637] shadow-sm">
+<span class="material-symbols-outlined text-[15px] text-[#4a705b]" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span class="font-label text-[11px] tracking-wide font-semibold">QR Scan Verified (WPA2/WPA3 Payload Valid)</span>
+</div>
+<!-- TACTILE PHYSICAL SPECIMEN CARD (Natural Cotton Linen Parchment) -->
+<div class="relative w-full max-w-[320px] bg-white text-[#222b27] rounded-2xl p-5 flex flex-col items-center text-center shadow-[0_12px_32px_-10px_rgba(40,55,48,0.12),0_1px_3px_rgba(0,0,0,0.05)] transition-transform duration-300 border border-[#e5e2dc]" id="specimen-card">
+<!-- Header Accent inside Specimen -->
+<div class="w-full flex items-center justify-between mb-3 border-b border-[#f0eee9] pb-3">
+<div class="flex items-center gap-2.5">
+<img alt="TablePass Logo" class="w-8 h-8 object-contain rounded-lg shadow-xs bg-[#f5f3ee] p-1 border border-[#e5e2dc]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBvHB8j8rn5eFjUis3QsMFp9doWZMjkTupOFNsxM8Lhzj1saejJ0D3nKIZqm5Z6BHUzx0fQppBVO_9bqZ8ug3xCjT3cTvca49CmOenr7_jeb1n3n4SV24grk_T5K3NBO4j-JDmeDkwfSUFjBdCxHoCADeRMBLVCrEcvZqm55ksmWro8eRoJsO-P6zGem-E-8k98U3PJaiv0W7SEfP8s__nxMMTVZaNmbJywwpTAy0s"/>
+<div class="flex flex-col text-left">
+<span class="font-headline text-[15px] leading-tight text-[#222b27] tracking-tight font-bold">Bluebird Roasters</span>
+<span class="font-label text-[10px] uppercase tracking-wider text-[#4a705b] font-semibold">Artisanal Espresso &amp; Brews</span>
+</div>
+</div>
+<span class="font-label text-[10px] px-2 py-0.5 rounded-md bg-sage-50 text-[#325744] font-bold border border-[#c7dbcf]">TABLE 04</span>
+</div>
+<!-- Specimen Headline Section -->
+<div class="my-1.5 flex flex-col items-center">
+<h3 class="font-headline font-semibold text-[22px] text-[#222b27] tracking-tight leading-snug">Free Guest Wi-Fi</h3>
+<p class="font-body text-[12px] text-[#55635b] mt-0.5">Scan with phone camera • Escanea para conectar</p>
+</div>
+<!-- HIGH CONTRAST QR CODE CONTAINER (Soothing Sage Accents) -->
+<div class="relative my-3.5 p-3.5 bg-[#fafaf7] rounded-xl shadow-xs border border-[#e5e2dc] flex items-center justify-center">
+<svg class="w-44 h-44 text-[#222b27]" fill="none" viewbox="0 0 160 160" xmlns="http://www.w3.org/2000/svg">
+<!-- Background Quiet Zone -->
+<rect fill="#FAFAF7" height="160" rx="8" width="160"></rect>
+<!-- Position Detection Patterns with Softer Curves -->
+<!-- Top-Left -->
+<rect fill="#222b27" height="40" rx="6" width="40" x="12" y="12"></rect>
+<rect fill="#FAFAF7" height="28" rx="4" width="28" x="18" y="18"></rect>
+<rect fill="#4a705b" height="16" rx="3" width="16" x="24" y="24"></rect>
+<!-- Top-Right -->
+<rect fill="#222b27" height="40" rx="6" width="40" x="108" y="12"></rect>
+<rect fill="#FAFAF7" height="28" rx="4" width="28" x="114" y="18"></rect>
+<rect fill="#4a705b" height="16" rx="3" width="16" x="120" y="24"></rect>
+<!-- Bottom-Left -->
+<rect fill="#222b27" height="40" rx="6" width="40" x="12" y="108"></rect>
+<rect fill="#FAFAF7" height="28" rx="4" width="28" x="18" y="114"></rect>
+<rect fill="#4a705b" height="16" rx="3" width="16" x="24" y="120"></rect>
+<!-- Timing & Module Mesh -->
+<g fill="#2e3833">
+<rect height="6" rx="1.5" width="6" x="58" y="16"></rect><rect height="6" rx="1.5" width="6" x="70" y="16"></rect><rect height="6" rx="1.5" width="6" x="82" y="16"></rect><rect height="6" rx="1.5" width="6" x="94" y="16"></rect>
+<rect height="6" rx="1.5" width="6" x="58" y="28"></rect><rect height="6" rx="1.5" width="6" x="82" y="28"></rect>
+<rect height="6" rx="1.5" width="6" x="16" y="58"></rect><rect height="6" rx="1.5" width="6" x="28" y="58"></rect><rect height="6" rx="1.5" width="6" x="40" y="58"></rect>
+<rect height="6" rx="1.5" width="6" x="16" y="70"></rect><rect height="6" rx="1.5" width="6" x="34" y="70"></rect><rect height="6" rx="1.5" width="6" x="46" y="70"></rect>
+<rect height="6" rx="1.5" width="6" x="16" y="82"></rect><rect height="6" rx="1.5" width="6" x="28" y="82"></rect><rect height="6" rx="1.5" width="6" x="40" y="82"></rect>
+<rect height="6" rx="1.5" width="6" x="16" y="94"></rect><rect height="6" rx="1.5" width="6" x="34" y="94"></rect>
+<!-- Data Clusters -->
+<rect height="6" rx="1.5" width="6" x="58" y="44"></rect><rect height="6" rx="1.5" width="6" x="70" y="44"></rect><rect height="6" rx="1.5" width="6" x="94" y="44"></rect>
+<rect height="6" rx="1.5" width="6" x="58" y="56"></rect><rect height="6" rx="1.5" width="6" x="82" y="56"></rect><rect height="6" rx="1.5" width="6" x="94" y="56"></rect>
+<rect height="6" rx="1.5" width="6" x="108" y="58"></rect><rect height="6" rx="1.5" width="6" x="120" y="58"></rect><rect height="6" rx="1.5" width="6" x="138" y="58"></rect>
+<rect height="6" rx="1.5" width="6" x="114" y="70"></rect><rect height="6" rx="1.5" width="6" x="126" y="70"></rect>
+<rect height="6" rx="1.5" width="6" x="108" y="82"></rect><rect height="6" rx="1.5" width="6" x="132" y="82"></rect><rect height="6" rx="1.5" width="6" x="144" y="82"></rect>
+<rect height="6" rx="1.5" width="6" x="58" y="108"></rect><rect height="6" rx="1.5" width="6" x="70" y="108"></rect><rect height="6" rx="1.5" width="6" x="94" y="108"></rect>
+<rect height="6" rx="1.5" width="6" x="58" y="120"></rect><rect height="6" rx="1.5" width="6" x="82" y="120"></rect>
+<rect height="6" rx="1.5" width="6" x="58" y="132"></rect><rect height="6" rx="1.5" width="6" x="70" y="132"></rect><rect height="6" rx="1.5" width="6" x="82" y="132"></rect><rect height="6" rx="1.5" width="6" x="94" y="132"></rect>
+<rect height="6" rx="1.5" width="6" x="108" y="108"></rect><rect height="6" rx="1.5" width="6" x="120" y="108"></rect><rect height="6" rx="1.5" width="6" x="138" y="108"></rect>
+<rect height="6" rx="1.5" width="6" x="114" y="120"></rect><rect height="6" rx="1.5" width="6" x="132" y="120"></rect>
+<rect height="6" rx="1.5" width="6" x="108" y="138"></rect><rect height="6" rx="1.5" width="6" x="126" y="138"></rect><rect height="6" rx="1.5" width="6" x="144" y="138"></rect>
+</g>
+<!-- Center Shield Cutout & Logo Badge with Herbal Sage & Terracotta Accent -->
+<rect fill="#FAFAF7" height="36" rx="8" width="36" x="62" y="62"></rect>
+<rect fill="#4a705b" height="30" rx="6" width="30" x="65" y="65"></rect>
+<path d="M72 83L80 72L88 83H72Z" fill="#c8f2d7"></path>
+<circle cx="80" cy="79" fill="#995732" r="2.5"></circle>
+</svg>
+<!-- Gentle Corner Aim Cues in Sage -->
+<div class="absolute -top-1 -left-1 w-2.5 h-2.5 bg-[#4a705b] rounded-tl-sm opacity-80"></div>
+<div class="absolute -top-1 -right-1 w-2.5 h-2.5 bg-[#4a705b] rounded-tr-sm opacity-80"></div>
+<div class="absolute -bottom-1 -left-1 w-2.5 h-2.5 bg-[#4a705b] rounded-bl-sm opacity-80"></div>
+<div class="absolute -bottom-1 -right-1 w-2.5 h-2.5 bg-[#4a705b] rounded-br-sm opacity-80"></div>
+</div>
+<!-- Readable Credentials Block in Crisp Porcelain Inset -->
+<div class="w-full bg-[#fbf9f4] border border-[#e5e2dc] p-3 rounded-xl text-left flex flex-col gap-2 shadow-xs">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2 min-w-0">
+<span class="material-symbols-outlined text-[16px] text-[#4a705b]">wifi</span>
+<span class="font-label text-[11px] text-[#616b65] uppercase font-semibold">Network:</span>
+<span class="font-label text-[13px] text-[#222b27] font-semibold truncate">Bluebird_Roasters_5G</span>
+</div>
+<button class="p-1 rounded-lg hover:bg-[#e3ece6] text-[#4a705b] transition-colors" onclick="notifyCopy('Bluebird_Roasters_5G')" title="Copy SSID" type="button">
+<span class="material-symbols-outlined text-[16px]">content_copy</span>
+</button>
+</div>
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2 min-w-0">
+<span class="material-symbols-outlined text-[16px] text-[#7c401d]">key</span>
+<span class="font-label text-[11px] text-[#616b65] uppercase font-semibold">Pass:</span>
+<span class="font-label text-[13px] text-[#222b27] font-semibold tracking-wide">roastery2Ø26!</span>
+</div>
+<button class="p-1 rounded-lg hover:bg-[#e3ece6] text-[#4a705b] transition-colors" onclick="notifyCopy('roastery2026!')" title="Copy Password" type="button">
+<span class="material-symbols-outlined text-[16px]">content_copy</span>
+</button>
+</div>
+</div>
+<!-- Specimen Footer Note -->
+<div class="mt-3 w-full flex items-center justify-center gap-1.5 text-[#717973] font-body text-[11px] leading-tight">
+<span>Instagram: @bluebirdroasters</span>
+<span>•</span>
+<span>2h courtesy limit</span>
+</div>
+</div>
+<!-- Cut & Fold Guide Bar Indicator -->
+<div class="w-full max-w-[320px] mt-4 flex items-center gap-2 px-3.5 py-2 rounded-xl bg-white border border-[#e5e2dc] text-[#55635b] shadow-xs">
+<span class="material-symbols-outlined text-[17px] text-[#4a705b]">content_cut</span>
+<span class="w-full border-t border-dashed border-[#c1c8c1]"></span>
+<span class="font-label text-[11px] whitespace-nowrap text-[#616b65] font-medium">Fold here for 5×7" Table Tent</span>
+</div>
+<!-- Proof Controls Mini Toolbar -->
+<div class="flex items-center gap-2 mt-4">
+<button class="px-3 py-1.5 rounded-xl bg-white border border-[#e5e2dc] text-[#222b27] font-label text-[12px] flex items-center gap-1.5 shadow-sm hover:bg-[#f5f3ee] transition-colors font-medium" onclick="toggleCardOrientation()" type="button">
+<span class="material-symbols-outlined text-[16px] text-[#4a705b]">screen_rotation</span>
+<span>Rotate Proof</span>
+</button>
+<button class="px-3 py-1.5 rounded-xl bg-white border border-[#e5e2dc] text-[#222b27] font-label text-[12px] flex items-center gap-1.5 shadow-sm hover:bg-[#f5f3ee] transition-colors font-medium" onclick="cycleBleed()" type="button">
+<span class="material-symbols-outlined text-[16px] text-[#4a705b]">crop_free</span>
+<span>Bleed Marks: <strong class="text-[#325744] font-bold" id="bleed-state">ON</strong></span>
+</button>
+</div>
+</div>
+</div>
+<!-- 2. QUICK FORMAT & PRESET SELECTOR -->
+<div class="flex flex-col gap-4 bg-white border border-[#e5e2dc] p-4 rounded-2xl shadow-sm">
+<!-- Format Selector -->
+<div class="flex flex-col gap-2.5">
+<div class="flex items-center justify-between">
+<label class="font-label text-[12px] text-[#222b27] uppercase font-bold tracking-wider flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-[#4a705b]">aspect_ratio</span>
+              Card Physical Format
+            </label>
+<span class="font-label text-[11px] text-[#4a705b] font-semibold">Standard US/ISO</span>
+</div>
+<div class="grid grid-cols-2 gap-2.5">
+<button class="format-pill p-3 rounded-xl bg-sage-50 border-2 border-[#4a705b] text-[#222b27] font-label text-left flex items-center justify-between shadow-xs transition-all" onclick="selectFormat(this, '4x6')" type="button">
+<div class="flex flex-col">
+<span class="font-bold text-[14px] text-[#222b27]">4×6" Counter</span>
+<span class="text-[#55635b] text-[11px] font-medium">Acrylic Standee Preset</span>
+</div>
+<span class="material-symbols-outlined text-[20px] text-[#4a705b]">check_circle</span>
+</button>
+<button class="format-pill p-3 rounded-xl bg-[#fafaf7] border border-[#e5e2dc] text-[#222b27] font-label text-left flex items-center justify-between shadow-xs transition-all hover:bg-[#f5f3ee]" onclick="selectFormat(this, '5x7')" type="button">
+<div class="flex flex-col">
+<span class="font-semibold text-[14px] text-[#222b27]">5×7" Tent</span>
+<span class="text-[#717973] text-[11px]">Tri-Fold Dining Spec</span>
+</div>
+<span class="material-symbols-outlined text-[20px] text-[#c1c8c1]">radio_button_unchecked</span>
+</button>
+<button class="format-pill p-3 rounded-xl bg-[#fafaf7] border border-[#e5e2dc] text-[#222b27] font-label text-left flex items-center justify-between shadow-xs transition-all hover:bg-[#f5f3ee]" onclick="selectFormat(this, '3.5x2')" type="button">
+<div class="flex flex-col">
+<span class="font-semibold text-[14px] text-[#222b27]">3.5×2" Card</span>
+<span class="text-[#717973] text-[11px]">Register Receipt Inset</span>
+</div>
+<span class="material-symbols-outlined text-[20px] text-[#c1c8c1]">radio_button_unchecked</span>
+</button>
+<button class="format-pill p-3 rounded-xl bg-[#fafaf7] border border-[#e5e2dc] text-[#222b27] font-label text-left flex items-center justify-between shadow-xs transition-all hover:bg-[#f5f3ee]" onclick="selectFormat(this, 'full')" type="button">
+<div class="flex flex-col">
+<span class="font-semibold text-[14px] text-[#222b27]">Full Page</span>
+<span class="text-[#717973] text-[11px]">Bulletin Board Display</span>
+</div>
+<span class="material-symbols-outlined text-[20px] text-[#c1c8c1]">radio_button_unchecked</span>
+</button>
+</div>
+</div>
+<!-- Paper Sheet Layout Switcher -->
+<div class="flex flex-col gap-2 pt-1 border-t border-[#f0eee9]">
+<div class="flex items-center justify-between">
+<label class="font-label text-[12px] text-[#222b27] uppercase font-bold tracking-wider flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-[#4a705b]">layers</span>
+              Printer Stock Sheet
+            </label>
+<span class="font-label text-[11px] text-[#717973] font-medium">2 Cards / Sheet</span>
+</div>
+<div class="grid grid-cols-2 gap-2">
+<button class="paper-btn px-3 py-2.5 rounded-xl bg-sage-50 border-2 border-[#4a705b] text-[#294637] font-label text-[13px] flex items-center justify-center gap-1.5 font-bold shadow-xs" onclick="selectPaper(this, 'Letter')" type="button">
+<span class="material-symbols-outlined text-[17px] text-[#4a705b]">description</span>
+<span>US Letter (8.5×11")</span>
+</button>
+<button class="paper-btn px-3 py-2.5 rounded-xl bg-[#fafaf7] border border-[#e5e2dc] text-[#55635b] font-label text-[13px] flex items-center justify-center gap-1.5 hover:bg-[#f5f3ee] transition-colors" onclick="selectPaper(this, 'A4')" type="button">
+<span class="material-symbols-outlined text-[17px]">newspaper</span>
+<span>A4 (210×297mm)</span>
+</button>
+</div>
+</div>
+<!-- Curated Style Presets Horizontal Scroll (Linen & Sage Active) -->
+<div class="flex flex-col gap-2 pt-1 border-t border-[#f0eee9]">
+<label class="font-label text-[12px] text-[#222b27] uppercase font-bold tracking-wider flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-[#4a705b]">palette</span>
+            Aesthetic Specimen Theme
+          </label>
+<div class="flex items-center gap-2 overflow-x-auto pb-1 scrollbar-none">
+<button class="preset-chip shrink-0 px-3.5 py-1.5 rounded-full bg-[#3e6551] text-white font-label text-[12px] flex items-center gap-1.5 shadow-sm border border-[#325744] font-semibold" onclick="applyPreset('Linen &amp; Sage', this)" type="button">
+<span class="w-2.5 h-2.5 rounded-full bg-[#c8f2d7]"></span>
+<span>Linen &amp; Sage</span>
+</button>
+<button class="preset-chip shrink-0 px-3.5 py-1.5 rounded-full bg-[#fafaf7] border border-[#e5e2dc] text-[#4a5550] font-label text-[12px] flex items-center gap-1.5 hover:bg-[#f5f3ee] transition-colors" onclick="applyPreset('Warm Bistro', this)" type="button">
+<span class="w-2.5 h-2.5 rounded-full bg-[#d8783b]"></span>
+<span>Warm Bistro</span>
+</button>
+<button class="preset-chip shrink-0 px-3.5 py-1.5 rounded-full bg-[#fafaf7] border border-[#e5e2dc] text-[#4a5550] font-label text-[12px] flex items-center gap-1.5 hover:bg-[#f5f3ee] transition-colors" onclick="applyPreset('Minimalist Cafe', this)" type="button">
+<span class="w-2.5 h-2.5 rounded-full bg-[#a38c80]"></span>
+<span>Minimalist Cafe</span>
+</button>
+<button class="preset-chip shrink-0 px-3.5 py-1.5 rounded-full bg-[#fafaf7] border border-[#e5e2dc] text-[#4a5550] font-label text-[12px] flex items-center gap-1.5 hover:bg-[#f5f3ee] transition-colors" onclick="applyPreset('Modern Coworking', this)" type="button">
+<span class="w-2.5 h-2.5 rounded-full bg-[#4a705b]"></span>
+<span>Modern Coworking</span>
+</button>
+</div>
+</div>
+</div>
+<!-- 3. REAL-TIME QUALITY VALIDATION & METRICS -->
+<div class="flex flex-col gap-3 bg-white border border-[#e5e2dc] p-4 rounded-2xl shadow-sm">
+<div class="flex items-center justify-between">
+<span class="font-label text-[12px] uppercase font-bold tracking-wider text-[#222b27] flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[17px] text-[#4a705b]">analytics</span>
+            Physical Legibility Audit
+          </span>
+<span class="px-2.5 py-0.5 rounded-full bg-sage-50 border border-[#c7dbcf] text-[#294637] font-label text-[11px] font-bold">Ready for Print</span>
+</div>
+<!-- Metrics Badges Matrix -->
+<div class="grid grid-cols-2 gap-2.5">
+<div class="flex items-center gap-2.5 p-3 rounded-xl bg-[#fafaf7] border border-[#e5e2dc]">
+<span class="material-symbols-outlined text-[22px] text-[#4a705b]" style="font-variation-settings: 'FILL' 1;">verified_user</span>
+<div class="flex flex-col min-w-0">
+<span class="font-label text-[10px] text-[#717973] uppercase font-semibold">Luminance Contrast</span>
+<span class="font-label text-[13px] text-[#222b27] font-bold truncate">14.2:1 (AAA Pass)</span>
+</div>
+</div>
+<div class="flex items-center gap-2.5 p-3 rounded-xl bg-[#fafaf7] border border-[#e5e2dc]">
+<span class="material-symbols-outlined text-[22px] text-[#4a705b]">center_focus_strong</span>
+<div class="flex flex-col min-w-0">
+<span class="font-label text-[10px] text-[#717973] uppercase font-semibold">Quiet Margin</span>
+<span class="font-label text-[13px] text-[#222b27] font-bold truncate">6.4mm Safe Zone</span>
+</div>
+</div>
+</div>
+<!-- Quick Action Bar -->
+<div class="flex items-center justify-between pt-1 border-t border-[#f0eee9]">
+<div class="flex items-center gap-1.5">
+<button class="min-w-[38px] min-h-[38px] rounded-xl bg-[#fafaf7] border border-[#e5e2dc] flex items-center justify-center text-[#4a5550] hover:bg-[#f5f3ee] transition-colors" onclick="triggerStudioHistory('undo')" title="Undo" type="button">
+<span class="material-symbols-outlined text-[18px]">undo</span>
+</button>
+<button class="min-w-[38px] min-h-[38px] rounded-xl bg-[#fafaf7] border border-[#e5e2dc] flex items-center justify-center text-[#4a5550] hover:bg-[#f5f3ee] transition-colors" onclick="triggerStudioHistory('redo')" title="Redo" type="button">
+<span class="material-symbols-outlined text-[18px]">redo</span>
+</button>
+<button class="min-h-[38px] px-3 rounded-xl bg-[#fafaf7] border border-[#e5e2dc] text-[#4a5550] font-label text-[12px] flex items-center gap-1 hover:bg-[#f5f3ee] transition-colors font-medium" onclick="resetStudioDefaults()" type="button">
+<span class="material-symbols-outlined text-[16px] text-[#4a705b]">restart_alt</span>
+<span>Reset</span>
+</button>
+</div>
+<button class="min-h-[38px] px-3.5 rounded-xl bg-sage-50 border border-[#c7dbcf] text-[#294637] font-label text-[12px] flex items-center gap-1.5 hover:bg-sage-100 transition-colors font-semibold" onclick="saveProfile()" type="button">
+<span class="material-symbols-outlined text-[16px] text-[#4a705b]">save</span>
+<span>Save Network</span>
+</button>
+</div>
+</div>
+<!-- 4. BOTTOM DEDICATED ACTION BAR -->
+<div class="flex flex-col gap-2.5 bg-white border border-[#e5e2dc] p-3.5 rounded-2xl shadow-sm">
+<!-- Primary CTA in Calming Sage Green -->
+<button class="w-full min-h-[48px] px-4 rounded-xl bg-[#3e6551] hover:bg-[#325744] text-white font-label text-[14px] flex items-center justify-center gap-2 shadow-sm active:scale-[0.99] transition-all font-semibold tracking-wide" onclick="downloadPrintPDF()" type="button">
+<span class="material-symbols-outlined text-[20px]">picture_as_pdf</span>
+<span>Download Print PDF (Letter Sheet)</span>
+</button>
+<!-- Secondary Direct Utility Buttons -->
+<div class="grid grid-cols-2 gap-2">
+<button class="min-h-[42px] px-3 rounded-xl bg-[#fafaf7] border border-[#e5e2dc] text-[#222b27] font-label text-[12px] flex items-center justify-center gap-1.5 hover:bg-[#f5f3ee] transition-colors font-medium" onclick="window.print()" type="button">
+<span class="material-symbols-outlined text-[17px] text-[#4a705b]">print</span>
+<span>Direct AirPrint</span>
+</button>
+<button class="min-h-[42px] px-3 rounded-xl bg-[#fafaf7] border border-[#e5e2dc] text-[#222b27] font-label text-[12px] flex items-center justify-center gap-1.5 hover:bg-[#f5f3ee] transition-colors font-medium" onclick="exportVectors()" type="button">
+<span class="material-symbols-outlined text-[17px] text-[#4a705b]">image</span>
+<span>Vector SVG / PNG</span>
+</button>
+</div>
+</div>
+<!-- Notification Toast Container -->
+<div class="fixed bottom-24 left-1/2 -translate-x-1/2 px-4 py-2 rounded-xl bg-white text-[#222b27] border border-[#c7dbcf] font-label text-[12px] flex items-center gap-2 shadow-lg opacity-0 pointer-events-none transition-all duration-300 z-50 font-medium" id="studio-toast">
+<span class="material-symbols-outlined text-[17px] text-[#4a705b]" id="toast-icon">check_circle</span>
+<span id="toast-message">Configuration Saved</span>
+</div>
+</div>
+</main>
+<!-- Serene Bottom Navigation Tab Bar -->
+<nav class="fixed bottom-0 w-full z-50 pb-safe bg-[#fbf9f4]/95 backdrop-blur-md border-t border-[#e5e2dc] shadow-[0_-2px_12px_rgba(0,0,0,0.03)]" data-active-classes="text-[#294637] font-semibold bg-sage-50 border border-[#c7dbcf]">
+<div class="flex justify-around items-center h-16 px-2">
+<a class="flex flex-col items-center justify-center min-w-[48px] min-h-[44px] w-full py-1 text-[#616b65] hover:text-[#222b27] transition-colors rounded-xl" data-path="wi-fi" href="#">
+<span class="material-symbols-outlined text-[20px]">wifi</span>
+<span class="font-label text-[11px] mt-0.5 font-medium">1. Wi-Fi</span>
+</a>
+<a aria-current="page" class="flex flex-col items-center justify-center min-w-[48px] min-h-[44px] w-full py-1 transition-colors rounded-xl text-[#294637] font-semibold bg-sage-50 border border-[#c7dbcf] shadow-xs" data-path="studio" href="#">
+<span class="material-symbols-outlined text-[20px] text-[#4a705b]">aspect_ratio</span>
+<span class="font-label text-[11px] mt-0.5">2. Studio</span>
+</a>
+<a class="flex flex-col items-center justify-center min-w-[48px] min-h-[44px] w-full py-1 text-[#616b65] hover:text-[#222b27] transition-colors rounded-xl" data-path="brand" href="#">
+<span class="material-symbols-outlined text-[20px]">palette</span>
+<span class="font-label text-[11px] mt-0.5 font-medium">3. Brand</span>
+</a>
+<a class="flex flex-col items-center justify-center min-w-[48px] min-h-[44px] w-full py-1 text-[#616b65] hover:text-[#222b27] transition-colors rounded-xl" data-path="export" href="#">
+<span class="material-symbols-outlined text-[20px]">print</span>
+<span class="font-label text-[11px] mt-0.5 font-medium">4. Export</span>
+</a>
+</div>
+</nav>
+<script>
+    // Toast Helper
+    function showToast(msg, icon = 'check_circle') {
+      const toast = document.getElementById('studio-toast');
+      const msgEl = document.getElementById('toast-message');
+      const iconEl = document.getElementById('toast-icon');
+      if (!toast || !msgEl) return;
+      msgEl.textContent = msg;
+      iconEl.textContent = icon;
+      toast.classList.remove('opacity-0', 'pointer-events-none');
+      toast.classList.add('opacity-100');
+      setTimeout(() => {
+        toast.classList.add('opacity-0', 'pointer-events-none');
+        toast.classList.remove('opacity-100');
+      }, 2400);
+    }
+
+    // Copy Clipboard Helper
+    function notifyCopy(text) {
+      if (navigator.clipboard) {
+        navigator.clipboard.writeText(text);
+      }
+      showToast(`Copied "${text}" to clipboard`, 'content_copy');
+    }
+
+    // Viewport Switcher
+    function switchStudioView(mode) {
+      const tabProof = document.getElementById('tab-proof');
+      const tabControls = document.getElementById('tab-controls');
+      if (mode === 'proof') {
+        tabProof.className = "flex items-center justify-center gap-1.5 py-2 px-3 rounded-lg bg-white text-[#222b27] shadow-sm font-label text-[13px] font-semibold border border-[#e5e2dc] transition-all";
+        tabControls.className = "flex items-center justify-center gap-1.5 py-2 px-3 rounded-lg text-[#616b65] hover:text-[#222b27] font-label text-[13px] font-medium transition-all";
+        showToast('Viewing 1:1 Physical Specimen Canvas', 'crop');
+      } else {
+        tabControls.className = "flex items-center justify-center gap-1.5 py-2 px-3 rounded-lg bg-white text-[#222b27] shadow-sm font-label text-[13px] font-semibold border border-[#e5e2dc] transition-all";
+        tabProof.className = "flex items-center justify-center gap-1.5 py-2 px-3 rounded-lg text-[#616b65] hover:text-[#222b27] font-label text-[13px] font-medium transition-all";
+        showToast('Switched to Card Parameter Tweaks', 'tune');
+      }
+    }
+
+    // Card Format Pill Selector
+    function selectFormat(btn, type) {
+      document.querySelectorAll('.format-pill').forEach(el => {
+        el.className = "format-pill p-3 rounded-xl bg-[#fafaf7] border border-[#e5e2dc] text-[#222b27] font-label text-left flex items-center justify-between shadow-xs transition-all hover:bg-[#f5f3ee]";
+        const icon = el.querySelector('.material-symbols-outlined');
+        if (icon) {
+          icon.textContent = 'radio_button_unchecked';
+          icon.className = 'material-symbols-outlined text-[20px] text-[#c1c8c1]';
+        }
+        const title = el.querySelector('.font-bold, .font-semibold');
+        if (title) title.className = 'font-semibold text-[14px] text-[#222b27]';
+      });
+
+      btn.className = "format-pill p-3 rounded-xl bg-sage-50 border-2 border-[#4a705b] text-[#222b27] font-label text-left flex items-center justify-between shadow-xs transition-all";
+      const title = btn.querySelector('.font-bold, .font-semibold');
+      if (title) title.className = 'font-bold text-[14px] text-[#222b27]';
+      const icon = btn.querySelector('.material-symbols-outlined');
+      if (icon) {
+        icon.textContent = 'check_circle';
+        icon.className = 'material-symbols-outlined text-[20px] text-[#4a705b]';
+      }
+
+      const card = document.getElementById('specimen-card');
+      if (card) {
+        if (type === '3.5x2') {
+          card.style.maxWidth = '280px';
+        } else if (type === '5x7') {
+          card.style.maxWidth = '340px';
+        } else {
+          card.style.maxWidth = '320px';
+        }
+      }
+      showToast(`Format set to ${type.toUpperCase()}`, 'aspect_ratio');
+    }
+
+    // Paper Selector
+    function selectPaper(btn, sheet) {
+      document.querySelectorAll('.paper-btn').forEach(el => {
+        el.className = "paper-btn px-3 py-2.5 rounded-xl bg-[#fafaf7] border border-[#e5e2dc] text-[#55635b] font-label text-[13px] flex items-center justify-center gap-1.5 hover:bg-[#f5f3ee] transition-colors";
+      });
+      btn.className = "paper-btn px-3 py-2.5 rounded-xl bg-sage-50 border-2 border-[#4a705b] text-[#294637] font-label text-[13px] flex items-center justify-center gap-1.5 font-bold shadow-xs";
+      showToast(`Printer sheet set to ${sheet}`, 'layers');
+    }
+
+    // Preset Chips
+    function applyPreset(presetName, btn) {
+      document.querySelectorAll('.preset-chip').forEach(el => {
+        el.className = "preset-chip shrink-0 px-3.5 py-1.5 rounded-full bg-[#fafaf7] border border-[#e5e2dc] text-[#4a5550] font-label text-[12px] flex items-center gap-1.5 hover:bg-[#f5f3ee] transition-colors";
+      });
+      btn.className = "preset-chip shrink-0 px-3.5 py-1.5 rounded-full bg-[#3e6551] text-white font-label text-[12px] flex items-center gap-1.5 shadow-sm border border-[#325744] font-semibold";
+      showToast(`Theme preset: ${presetName}`, 'palette');
+    }
+
+    // Orientation Toggle
+    let isRotated = false;
+    function toggleCardOrientation() {
+      isRotated = !isRotated;
+      const card = document.getElementById('specimen-card');
+      if (card) {
+        card.style.transform = isRotated ? 'rotate(90deg) scale(0.92)' : 'none';
+        card.style.margin = isRotated ? '32px 0' : '0';
+      }
+      showToast(isRotated ? 'Rotated 90° Landscape' : 'Restored Portrait Orientation', 'screen_rotation');
+    }
+
+    // Bleed Toggle
+    let bleedActive = true;
+    function cycleBleed() {
+      bleedActive = !bleedActive;
+      const label = document.getElementById('bleed-state');
+      if (label) {
+        label.textContent = bleedActive ? 'ON' : 'OFF';
+        label.className = bleedActive ? 'text-[#325744] font-bold' : 'text-[#717973] font-bold';
+      }
+      showToast(bleedActive ? 'Bleed guides enabled (3mm)' : 'Bleed guides hidden', 'crop_free');
+    }
+
+    // History & Actions
+    function triggerStudioHistory(action) {
+      showToast(`${action.toUpperCase()} operation completed`, action);
+    }
+
+    function resetStudioDefaults() {
+      showToast('Reset specimen to default Bluebird template', 'restart_alt');
+    }
+
+    function saveProfile() {
+      showToast('Network Bluebird_Roasters_5G saved securely locally', 'security');
+    }
+
+    function downloadPrintPDF() {
+      showToast('Compiling 300 DPI vector PDF sheet...', 'picture_as_pdf');
+    }
+
+    function exportVectors() {
+      showToast('Exported SVG & 2400px PNG assets', 'file_download');
+    }
+  </script>
+</body></html>
